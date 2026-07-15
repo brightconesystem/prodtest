@@ -8,9 +8,10 @@ export default defineConfig({
     port: 5173,
     allowedHosts: 'all',
   },
-  preview: {
-    host: '0.0.0.0',
-    port: 5173,
-    allowedHosts: 'all',
+  test: {
+    environment: 'jsdom',
+    globals: true,
+    setupFiles: './src/test/setup.ts',
+    css: true,
   },
 });
